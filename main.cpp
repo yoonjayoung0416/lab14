@@ -45,7 +45,10 @@ int main()
     delete dsPtr; 
   }
   //catch구문에서는 예외클래스를 잡습니다.
-  
+  catch(const myException& e)
+  {
+    std::cerr << e.getMessage();
+  }
     return 0;
 
 }

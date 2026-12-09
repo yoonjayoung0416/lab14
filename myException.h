@@ -12,6 +12,6 @@ namespace yjy2372032
     public:
         myException(const std::string& m = "exception message")
         : message{m}{}
-        const std::string& getMessage() const { return message}
+        const std::string& getMessage() const { return message;}
     };
 }
