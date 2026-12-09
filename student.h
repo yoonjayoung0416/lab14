@@ -19,10 +19,6 @@ namespace yjy2372032
 		if (id < 1000000 || id > 9999999)
 			throw myException{"Invalid ID\n"}; //
 
-        {	std::cout << "Invalid ID\n";
-			std::exit(1);
-        }
-
 	}
 
 	void testScore(){
