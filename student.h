@@ -1,3 +1,6 @@
+
+// 3. 클래스1.h: 지난 실습에서 만든 클래스에 다음을 변경
+// std::exit함수를 호출하는 부분을 예외클래스에 메시지를 넣어 던지게 변경
 #pragma once
 #include <string>
 #include <iostream>

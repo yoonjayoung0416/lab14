@@ -1,3 +1,12 @@
+// 5. main.cpp: 테스트파일
+
+// -try구문안에 객체를 입력받고, 출력하는 테스트를 해보기 
+
+// -catch구문에서는 예외클래스를 잡습니다. 
+
+// cerr을 이용해 메시지를 터미널로 출력합니다. 
+
+
 #include "studentUniversity.h" 
 #include <memory> 
 #include <vector> 
